@@ -1,0 +1,2 @@
+Collected EEG data using NeuroSky MindWave headset
+Analyzed Attention, Meditation, Alpha, Beta, Theta, and Delta signals
