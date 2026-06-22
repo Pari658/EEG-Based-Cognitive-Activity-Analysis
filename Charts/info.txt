@@ -1,0 +1,1 @@
+This folder contains all the Analysis of data in form of charts.
